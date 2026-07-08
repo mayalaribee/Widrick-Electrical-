@@ -1,4 +1,5 @@
-import {
+npm install lucide-react
+  import {
   BatteryCharging,
   Cable,
   Wrench,
@@ -9,7 +10,17 @@ import {
   Phone,
   Mail,
 } from "lucide-react";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
 const services = [
   {
     title: "Batteries",
